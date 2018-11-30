@@ -1,5 +1,5 @@
 ## Facções:  
-`****O sistema de Factions basicamente é o sistema que todos conhece de dominar a facção do outro e tals.`  
+**`O sistema de Factions basicamente é o sistema que todos conhece de dominar a facção do outro e tals.`** 
 ###  Núcleo:  
 ``Pensei que uma facção para dominar a outra ela terá que quebrar seu "núcleo".  
 O núcleo de uma facção servirá somente para manter os terrenos já conquistados pela facção nada mais, se um núcleo for quebrado por qualquer outro jogador que não seja o líder da facção essa facção perdera seu território atual e todo o poder gasto para conquistar os territórios anteriores se perderá. Como fazer/conseguir o núcleo da facção? o núcleo e dado ao líder da facção em sua criação caso a facção seja dominada o líder terá que gerar outro núcleo  na loja da facção, lembrando também caso uma facção domine o território de outra 75% do dinheiro dentro do banco da facção dominada vai para a facção dominadora essa porcentagem varia pois as facções poderão diminuir esse custo no menu de loja para facções.  ``  	
