@@ -1,5 +1,5 @@
 
-	### IDEIA DE SERVIDOR DE FACÇÃO
+### IDEIA DE SERVIDOR DE FACÇÃO
 		
  Primeiramente quero deixar claro que o idealizador do projeto sou (luck) eu com ajuda para ajuste e criação de Wiljam.
 	
