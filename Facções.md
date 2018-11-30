@@ -7,9 +7,9 @@ O núcleo de uma facção servirá somente para manter os terrenos já conquista
   *``O Sistema de Facções terá uma diferença dentro dela, pois os lideres poderão dar aos seus seguidores participantes da mesma facção patentes ou decidir o que cada jogador precisa fazer para conseguir uma patente específica por exemplo:``*
   *``Sou líder de uma facção e tenho 15 membros nela e um desses membros é o capitão, eu criei 4 patentes elas são de estilo progressão por kill então o membro da minha facção começara como Soldado > Cabo > Sargento > Tenente > Aspirante > Capitão, o nome será decidido pelo capitão de cada facção e as kills poderão ser mudadas exemplo: 10 > 25 > 50 > 100, as patentes dentro da facção não necessariamente precisa ser em kills poderão sem em dinheiro dada a facção ou até mesmo blocos quebrados ou colocados.  ``*
 ### Permissões:  
- *``Cada facção terá seu próprio sistema de permissões diante aos cargos, cada cargo tem suas permissões essas permissões são editáveis pelo líder de cada facção.``  *		
+ *``Cada facção terá seu próprio sistema de permissões diante aos cargos, cada cargo tem suas permissões essas permissões são editáveis pelo líder de cada facção.``*  		
 ### Banco:  
-* ``Cada facção tem seu banco o banco é onde fica todo o dinheiro guardado da facção o líder da facção poderá setar uma meta para os membros de sua facção cumprirá através do(a) dia/semana/mês cada cargo terá uma meta diferente caso o líder desejar, quem poderá usar o dinheiro do banco é o líder ou quem o líder conceder permissão.  ``*
+ *``Cada facção tem seu banco o banco é onde fica todo o dinheiro guardado da facção o líder da facção poderá setar uma meta para os membros de sua facção cumprirá através do(a) dia/semana/mês cada cargo terá uma meta diferente caso o líder desejar, quem poderá usar o dinheiro do banco é o líder ou quem o líder conceder permissão.  ``*
 ### Custo:
  *`` Cada facção tem seu custo para manter seus gastos dentro do servidor e pelo tamanho do seu território.  
 Os custos são baseados pela quantidade de membros e o tamanho do território da facção se a facção ocupar apenas 1 chunk que é o mínimo que uma facção pode ocupar e essa facção ter 10 membros a taxa dela será multiplicada 1(Chunk) x 10(membros) por isso cada facção terá que utilizar bem de seu território.``*
