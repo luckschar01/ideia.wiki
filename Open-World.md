@@ -1,0 +1,10 @@
+#### Open World:  
+ *``O Sistema de mundo aberto vem se destacando cada vez mais dizer isso parece um pouco clichê mais não é..``* 
+
+#### Epic World Generator:  
+ *O nosso Open World será gerado com o sistema de geração do **Epic World Generator**, à mais ele causa LAG! na verdade não o que causa LAG e se tivermos que ficar carregando os chunks dele, basicamente usaremos um pré-loader tem plugin para isso que faz com que nao gere o mundo somente carregue tanto que quando criarmos o mundo delimitarmos o mesmo e carregarmos ele iremos retirar o plugin para possíveis abusos de administradores ultrapassando a barreira* `(sim e possível)`  
+
+- ##### Postos Avançados:
+ *Eu planejei também que teríamos nesse mundo alguns "postos avançados" no máximo 2 ou 3 essa ideia retirei da 1.13 e do jogo Rust,  esses postos não poderão ser dominados pelas facções elas não poderão morar dentro desses postos eles serão uma safe zone onde você pode comprar trocar suas ferramentas tudo isso com as maquinas do posto de avançado, nos postos avançados não poderão utilizar nenhuma ferramenta na mão se não o jogador poderá ser morto por ser uma safe zone.*  
+- ##### Postos de Controle:  
+ *Basicamente são lugares onde as facções terão que batalhar por recurso será meio que um "evento" contínuo, nesses postos terá baus que são aleatoriamente colocados em áreas especificas, e que terão um loot/items melhores como o mundo será delimitado terá no máximo 3 a 5 postos de controle espalhados pelo mapa a cada temporada ou reset do mapa serão espalhados novos postos de controle para os jogadores revorem suas jogatinas e procurarem por baus novos, lembrando também que nesses postos de controle há radiação então os jogadores precisa se equipar de uma roupa específica para poder entrar sem tomar dano, caso contrário ficara doente e para retirar a radiação do corpo o jogador deve morrer ou tomar pírulas anti radiação que são muito raras de se encontrar.*  
